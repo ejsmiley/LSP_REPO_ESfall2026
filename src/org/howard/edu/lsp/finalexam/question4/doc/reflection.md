@@ -1,0 +1,5 @@
+# Question 4
+
+If AI can write the code, why are you still pursuing a degree in computer science?
+
+To be honest Professor, this thought comes has come to me daily and quite frankly sometimes I wish I picked another major and minored in computer science/data science. With a lot of the technical skill required in my field becoming automated the job market is being effected and although it is an important field, the talent built around it seems to be losing value. I have always enjoyed coding and before the age of AI it seemed like a cool skill to have a progress in, but now with AI an entry level programmer(or a random person) can make projects as if they have had years upon years of experience. At the end of the day, I do just want a job, but I would hate to fight tooth and nail in this competitive field for a job, knowing that technology is actively moving towards making my skills useless.
